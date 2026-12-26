@@ -1,0 +1,22 @@
+.env
+bin/
+obj/
+
+.vs/
+*.user
+*.suo
+*.cache
+.idea/
+
+.vscode/
+
+.env.*
+!.env.example
+appsettings.Development.json
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
