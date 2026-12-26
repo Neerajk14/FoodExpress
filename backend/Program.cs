@@ -26,6 +26,7 @@ builder.Services.AddCors(options =>
     });
 });
 builder.Services.AddControllers();
+builder.Services.AddHealthChecks();
 builder.Services.AddSignalR();
 builder.Services.AddOpenApi();
 
@@ -92,5 +93,6 @@ app.UseAuthentication();
 app.UseAuthorization();
 
 app.MapControllers();
+app.MapHealthChecks("/health");
 app.MapHub<OrderHub>("/hubs/order");
 app.Run();
