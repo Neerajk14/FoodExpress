@@ -86,7 +86,6 @@ if (app.Environment.IsDevelopment())
     app.MapOpenApi();
 }
 
-app.UseHttpsRedirection();
 app.UseRouting();
 app.UseCors("FrontendPolicy");
 app.UseAuthentication();
