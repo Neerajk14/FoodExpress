@@ -1,5 +1,4 @@
-import Navbar from "@/components/layout/Navbar";
-import { Search } from "lucide-react";
+ import { Search } from "lucide-react";
 import { useEffect, useState } from "react";
 import { getActiveCategories } from "@/services/foodCategoryService";
 import { searchRestaurants } from "@/services/restaurantService";
@@ -95,8 +94,7 @@ const handleResetSearch = async () => {
 }, []);
   return (
     <div className="min-h-screen bg-white">
-      <Navbar />
-
+ 
       {/* Hero Section */}
       <section className="bg-orange-50 px-6 py-20 md:px-12">
         <div className="mx-auto max-w-7xl">
