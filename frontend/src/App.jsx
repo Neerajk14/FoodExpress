@@ -30,8 +30,14 @@ import PublicLayout from "./components/layout/PublicLayout";
 import Addresses from "./pages/customer/Addresses";
 import AdminDashboard from "./pages/admin/AdminDashboard";
 import AdminLayout from "./components/layout/AdminLayout";
+import Footer from "./components/layout/Footer";
+import Navbar from "./components/layout/Navbar";
 function App() {
   return (
+    <div className="min-h-screen flex flex-col">
+   
+ <Navbar/>
+
     <Routes>
       <Route path="/" element={<Home />} />
       <Route path="/login" element={<Login />} />
@@ -93,12 +99,14 @@ function App() {
       </Route>
       {/* Admin Routes */}
      <Route element={<ProtectedRoute allowedRoles={["Admin"]} />}>
-  <Route element={<AdminLayout />}>
-    <Route path="/admin" element={<AdminDashboard />} />
-  </Route>
-</Route>
+      <Route element={<AdminLayout />}>
+       <Route path="/admin" element={<AdminDashboard />} />
+      </Route>
+        </Route>
       <Route path="*" element={<NotFound />} />
     </Routes>
+      <Footer />
+</div>
   );
 }
 

@@ -1,15 +1,12 @@
 
 import { Outlet } from "react-router-dom";
 
-import Navbar from "./Navbar";
-import CustomerSidebar from "./CustomerSidebar";
-import Footer from "./Footer";
-
+ import CustomerSidebar from "./CustomerSidebar";
+ 
 function CustomerLayout() {
   return (
     <div className="min-h-screen bg-gray-50">
-      <Navbar />
-
+ 
       <div className="flex">
         <CustomerSidebar />
 
@@ -17,8 +14,7 @@ function CustomerLayout() {
           <Outlet />
         </main>
       </div>
-      <Footer/>
-    </div>
+     </div>
   );
 }
 
